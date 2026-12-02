@@ -59,7 +59,7 @@ Resposta:O pipeline pode falhar porque o arquivo index.html está em um caminho 
 
 Observação após a execução:A estrutura de pastas do projeto deve estar de acordo com o caminho configurado no workflow do GitHub Actions
 
-Evidência:
+Evidência: 6a693cf Rename index.html to site/index.html
 
 Copie a mensagem e o identificador curto do commit. Para consultar, use o histórico de commits da aba Code ou History em um arquivo.
 
@@ -69,19 +69,23 @@ Copie a mensagem e o identificador curto do commit. Para consultar, use o histó
 
 Se uma execução futura apresentar um erro, por que devemos anotar o identificador do commit associado a ela?
 
-Resposta
+Resposta: Devemos anotar o identificador do commit para saber exatamente qual versão do código foi utilizada naquela execução. Isso facilita identificar alterações que causaram o erro
 
-Observação após a execução
+Observação após a execução: O identificador do commit permite rastrear a versão do código associada à execução do pipeline, facilitando a análise e a correção de possíveis falhas.
 
 ### Q06
 
 A mudança do título já iniciou algum teste automático neste momento? O que ainda precisamos configurar?
 
-Resposta
+Resposta:A alteração do título, por si só, não inicia necessariamente um teste automático. Para isso, precisamos configurar o GitHub Actions para executar o workflow quando houver um push para a branch utilizada.
 
-Observação após a execução
+Observação após a execução: A alteração do título deve ser registrada em um novo commit. Após enviar o commit para o GitHub, podemos verificar na aba Actions se o pipeline foi iniciado automaticamente.
 
-Evidência
+Evidência: Identificador do commit: bd08ab5
+
+Mensagem: Altera titulo da pagina
+
+Diferença entre as versões: A versão anterior possuía o título antigo da página, enquanto a nova versão apresenta o título atualizado.
 
 Registre o identificador do novo commit e descreva em uma frase a diferença entre as duas versões.
 
@@ -91,19 +95,27 @@ Registre o identificador do novo commit e descreva em uma frase a diferença ent
 
 Por que executar testes sobre a mesma função utilizada pela interface ajuda a verificar a versão que vamos publicar?
 
-Resposta
+Resposta: Executar testes sobre a mesma função utilizada pela interface ajuda a verificar se a lógica principal do sistema está funcionando corretamente. Assim, conseguimos identificar erros antes da publicação.
 
-Observação após a execução
+Observação após a execução: Os testes automatizados verificam o comportamento da função utilizada pela interface, permitindo detectar possíveis falhas antes que a versão seja publicada
 
 ### Q08
 
 Defina o resultado esperado para três acertos e para nenhuma resposta marcada. Qual regra sustenta sua previsão?
 
-Resposta
+Resposta: Para três acertos, o resultado esperado é 3 pontos. Para nenhuma resposta marcada, o resultado esperado é 0 pontos.
 
-Observação após a execução
+A regra que sustenta essa previsão é que a função inicia a variável pontos com 0 e acrescenta 1 ponto somente quando a resposta não é null nem undefined e é igual ao gabarito correspondente.
 
-Evidência
+Observação após a execução: A função calcularPontuacao foi analisada para prever os resultados nos cenários de três acertos e nenhuma resposta marcada. A pontuação depende da comparação entre as respostas e o gabarito.
+
+Evidência: Resultados previstos:
+- Três acertos: 3 pontos.
+- Nenhuma resposta marcada: 0 pontos.
+
+Caminho da função: site/pontuacao.js
+
+Função: calcularPontuacao(respostas, gabarito)
 
 Escreva no arquivo de respostas os dois resultados previstos e o caminho da função.
 
@@ -113,7 +125,7 @@ Escreva no arquivo de respostas os dois resultados previstos e o caminho da fun�
 
 Qual é a sequência entre npm test, package.json e os arquivos de teste?
 
-Resposta
+Resposta: O comando npm test consulta o arquivo package.json, que contém o script de teste configurado. Esse script executa o programa de testes, que localiza e executa os arquivos de teste para verificar se as funções apresentam os resultados esperados.
 
 Observação após a execução
 
@@ -121,11 +133,17 @@ Observação após a execução
 
 Se o runner executar zero testes e terminar sem erro, isso é evidência suficiente para liberar a versão? O que você conferiria?
 
-Resposta
+Resposta: Não. Se o runner executar zero testes e terminar sem erro, isso não é evidência suficiente para liberar a versão
 
-Observação após a execução
+Observação após a execução: O resultado de zero testes pode indicar que o runner não encontrou os arquivos de teste ou que a configuração está incorreta. Antes de liberar a versão, é necessário confirmar que os testes foram identificados e executados, e que passaram sem falhas.
 
-Evidência
+Evidência:Arquivo de teste: tests/pontuacao.test.js
+
+Arquivo de configuração: package.json
+
+Comando definido para os testes: node --test
+
+Comando para executar: npm test
 
 Registre os caminhos do arquivo de teste e do package.json e o comando definido para os testes.
 
