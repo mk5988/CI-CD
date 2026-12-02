@@ -33,9 +33,11 @@ Que problema operacional pode ocorrer se cada integrante publicar uma cópia dif
 
 Resposta: Pode ocorrer divergência entre as versões do código
 
-Observação após a execução
+Observação após a execução: A atividade foi realizada com o código versionado no GitHub, permitindo identificar a versão utilizada por meio dos commits.
 
-Evidência
+Evidência:Repositório: https://github.com/mk5988/CI-CD
+
+Branch: main
 
 Anote no arquivo de respostas o link do repositório e o nome da branch.
 
@@ -53,11 +55,11 @@ Observação após a execução: Ao realizar o commit no GitHub, a alteração f
 
 O que pode acontecer com nosso pipeline se site/index.html ficar dentro de projeto_inicial/site/index.html no repositório?
 
-Resposta
+Resposta:O pipeline pode falhar porque o arquivo index.html está em um caminho diferente.Se o workflow estiver configurado para encontrar site/index.html na raiz do repositório, ele não encontrará o arquivo dentro de projeto_inicial/site/index.html
 
-Observação após a execução
+Observação após a execução:A estrutura de pastas do projeto deve estar de acordo com o caminho configurado no workflow do GitHub Actions
 
-Evidência
+Evidência:
 
 Copie a mensagem e o identificador curto do commit. Para consultar, use o histórico de commits da aba Code ou History em um arquivo.
 
